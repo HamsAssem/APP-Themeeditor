@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Existing base styles — kept intact so non-Tailwind pages look the same */
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* ─── Theme Editor shell ─────────────────────────────────────── */
+.te-scrollbar::-webkit-scrollbar        { width: 4px; }
+.te-scrollbar::-webkit-scrollbar-track  { background: transparent; }
+.te-scrollbar::-webkit-scrollbar-thumb  { background: #3a3a5c; border-radius: 2px; }
+
+/* Section item drag handle */
+.te-drag-handle { cursor: grab; }
+.te-drag-handle:active { cursor: grabbing; }
